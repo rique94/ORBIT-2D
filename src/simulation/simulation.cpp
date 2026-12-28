@@ -6,11 +6,10 @@
 #include "../../headers/window/window.h"
 #include "../../headers/objects/celestialObjects.h"
 
-
 // função de simular
 int simulation()
 {
-    while  (true)
+    while (true)
     {
         if (IsKeyPressed(KEY_ESCAPE))
         {
@@ -25,18 +24,25 @@ int simulation()
 
         ClearBackground(BLACK);
 
-        //desenhando o layout dessa tela
-        DrawRectangle(0, 0, 300, WindowY, darkGray);
+        // desenhando o layout dessa tela
+        DrawRectangle(0, 0, 280, WindowY, darkGray);
 
-        //teste
-        DrawCircle(65, 65, 50, GOLD);
-        DrawText("Estrela", 25, 125, 20, WHITE);
-
-        //desenhando uma estrela
-        DrawCircle(550, 300, littleYellow.getRadius(), littleYellow.getColor());
+        // Desenhando os objetos da barra fixa
+        // Sol
+        SunPanel.DrawCelestialObjectPanel();
+        // Mercurio
+        MercuryPanel.DrawCelestialObjectPanel();
+        // Venus
+        VenusPanel.DrawCelestialObjectPanel();
+        // Terra
+        EarthPanel.DrawCelestialObjectPanel();
+        // Marte
+        MarsPanel.DrawCelestialObjectPanel();
+        //Jupiter
+        JupiterPanel.DrawCelestialObjectPanel();
+        //Saturno
+        SaturnPanel.DrawCelestialObjectPanel();
 
         EndDrawing();
     }
-
-    return 1;
 }

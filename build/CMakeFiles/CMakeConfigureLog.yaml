@@ -11,11 +11,11 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
       - "CMakeLists.txt:3 (project)"
     mode: "program"
     variable: "CMAKE_MAKE_PROGRAM"
-    description: "Path to a program."
+    description: "Program used to build from build.ninja files."
     settings:
       SearchFramework: "NEVER"
       SearchAppBundle: "NEVER"
@@ -25,11 +25,10 @@ events:
       CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
       CMAKE_FIND_USE_INSTALL_PREFIX: true
     names:
-      - "mingw32-make.exe"
+      - "ninja-build"
+      - "ninja"
+      - "samu"
     candidate_directories:
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/msys64/ucrt64/sbin/"
-      - "C:/msys64/ucrt64/"
       - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/"
       - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
@@ -47,6 +46,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -67,16 +67,310 @@ events:
       - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/henri/.local/bin/"
       - "C:/Users/henri/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
-      - "/REGISTRY-NOTFOUND/bin/"
-      - "c:/MinGW/bin/"
-      - "/MinGW/bin/"
-      - "/REGISTRY-NOTFOUND/MinGW/bin/"
     searched_directories:
-      - "C:/msys64/ucrt64/bin/mingw32-make.exe.com"
-    found: "C:/msys64/ucrt64/bin/mingw32-make.exe"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/ninja-build.com"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/ninja-build.exe"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/ninja-build"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/ninja.com"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/ninja.exe"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/ninja"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/samu.com"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/samu.exe"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/samu"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/ninja-build.com"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/ninja-build.exe"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/ninja-build"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/ninja.com"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/ninja.exe"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/ninja"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/samu.com"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/samu.exe"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/samu"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja-build.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja-build.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja-build"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/samu.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/samu.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/samu"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/ninja-build.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/ninja-build.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/ninja-build"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/ninja.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/ninja.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/ninja"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/samu.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/samu.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/samu"
+      - "C:/Windows/System32/ninja-build.com"
+      - "C:/Windows/System32/ninja-build.exe"
+      - "C:/Windows/System32/ninja-build"
+      - "C:/Windows/System32/ninja.com"
+      - "C:/Windows/System32/ninja.exe"
+      - "C:/Windows/System32/ninja"
+      - "C:/Windows/System32/samu.com"
+      - "C:/Windows/System32/samu.exe"
+      - "C:/Windows/System32/samu"
+      - "C:/Windows/ninja-build.com"
+      - "C:/Windows/ninja-build.exe"
+      - "C:/Windows/ninja-build"
+      - "C:/Windows/ninja.com"
+      - "C:/Windows/ninja.exe"
+      - "C:/Windows/ninja"
+      - "C:/Windows/samu.com"
+      - "C:/Windows/samu.exe"
+      - "C:/Windows/samu"
+      - "C:/Windows/System32/wbem/ninja-build.com"
+      - "C:/Windows/System32/wbem/ninja-build.exe"
+      - "C:/Windows/System32/wbem/ninja-build"
+      - "C:/Windows/System32/wbem/ninja.com"
+      - "C:/Windows/System32/wbem/ninja.exe"
+      - "C:/Windows/System32/wbem/ninja"
+      - "C:/Windows/System32/wbem/samu.com"
+      - "C:/Windows/System32/wbem/samu.exe"
+      - "C:/Windows/System32/wbem/samu"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja-build.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja-build.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja-build"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/samu.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/samu.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/samu"
+      - "C:/Windows/System32/OpenSSH/ninja-build.com"
+      - "C:/Windows/System32/OpenSSH/ninja-build.exe"
+      - "C:/Windows/System32/OpenSSH/ninja-build"
+      - "C:/Windows/System32/OpenSSH/ninja.com"
+      - "C:/Windows/System32/OpenSSH/ninja.exe"
+      - "C:/Windows/System32/OpenSSH/ninja"
+      - "C:/Windows/System32/OpenSSH/samu.com"
+      - "C:/Windows/System32/OpenSSH/samu.exe"
+      - "C:/Windows/System32/OpenSSH/samu"
+      - "C:/Program Files/dotnet/ninja-build.com"
+      - "C:/Program Files/dotnet/ninja-build.exe"
+      - "C:/Program Files/dotnet/ninja-build"
+      - "C:/Program Files/dotnet/ninja.com"
+      - "C:/Program Files/dotnet/ninja.exe"
+      - "C:/Program Files/dotnet/ninja"
+      - "C:/Program Files/dotnet/samu.com"
+      - "C:/Program Files/dotnet/samu.exe"
+      - "C:/Program Files/dotnet/samu"
+      - "C:/Program Files/nodejs/ninja-build.com"
+      - "C:/Program Files/nodejs/ninja-build.exe"
+      - "C:/Program Files/nodejs/ninja-build"
+      - "C:/Program Files/nodejs/ninja.com"
+      - "C:/Program Files/nodejs/ninja.exe"
+      - "C:/Program Files/nodejs/ninja"
+      - "C:/Program Files/nodejs/samu.com"
+      - "C:/Program Files/nodejs/samu.exe"
+      - "C:/Program Files/nodejs/samu"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/ninja-build.com"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/ninja-build.exe"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/ninja-build"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/ninja.com"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/ninja.exe"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/ninja"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/samu.com"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/samu.exe"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/samu"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/ninja-build.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/ninja-build.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/ninja-build"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/ninja.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/ninja.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/ninja"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/samu.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/samu.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/samu"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/ninja-build.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/ninja-build.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/ninja-build"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/ninja.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/ninja.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/ninja"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/samu.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/samu.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/samu"
+      - "C:/Program Files/Go/bin/ninja-build.com"
+      - "C:/Program Files/Go/bin/ninja-build.exe"
+      - "C:/Program Files/Go/bin/ninja-build"
+      - "C:/Program Files/Go/bin/ninja.com"
+      - "C:/Program Files/Go/bin/ninja.exe"
+      - "C:/Program Files/Go/bin/ninja"
+      - "C:/Program Files/Go/bin/samu.com"
+      - "C:/Program Files/Go/bin/samu.exe"
+      - "C:/Program Files/Go/bin/samu"
+      - "C:/Program Files/Git/cmd/ninja-build.com"
+      - "C:/Program Files/Git/cmd/ninja-build.exe"
+      - "C:/Program Files/Git/cmd/ninja-build"
+      - "C:/Program Files/Git/cmd/ninja.com"
+      - "C:/Program Files/Git/cmd/ninja.exe"
+      - "C:/Program Files/Git/cmd/ninja"
+      - "C:/Program Files/Git/cmd/samu.com"
+      - "C:/Program Files/Git/cmd/samu.exe"
+      - "C:/Program Files/Git/cmd/samu"
+      - "C:/Program Files/GitHub CLI/ninja-build.com"
+      - "C:/Program Files/GitHub CLI/ninja-build.exe"
+      - "C:/Program Files/GitHub CLI/ninja-build"
+      - "C:/Program Files/GitHub CLI/ninja.com"
+      - "C:/Program Files/GitHub CLI/ninja.exe"
+      - "C:/Program Files/GitHub CLI/ninja"
+      - "C:/Program Files/GitHub CLI/samu.com"
+      - "C:/Program Files/GitHub CLI/samu.exe"
+      - "C:/Program Files/GitHub CLI/samu"
+      - "C:/Program Files/VSCodium/bin/ninja-build.com"
+      - "C:/Program Files/VSCodium/bin/ninja-build.exe"
+      - "C:/Program Files/VSCodium/bin/ninja-build"
+      - "C:/Program Files/VSCodium/bin/ninja.com"
+      - "C:/Program Files/VSCodium/bin/ninja.exe"
+      - "C:/Program Files/VSCodium/bin/ninja"
+      - "C:/Program Files/VSCodium/bin/samu.com"
+      - "C:/Program Files/VSCodium/bin/samu.exe"
+      - "C:/Program Files/VSCodium/bin/samu"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/ninja-build"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/ninja.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/ninja"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/samu.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/samu.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/samu"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/ninja-build"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/ninja.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/ninja"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/samu.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/samu.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/samu"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/ninja-build"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/ninja.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/ninja"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/samu.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/samu.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/samu"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/ninja-build"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/ninja.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/ninja"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/samu.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/samu.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/samu"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/ninja-build"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/ninja.com"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/ninja"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/samu.com"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/samu.exe"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/samu"
+      - "C:/Users/henri/AppData/Roaming/npm/ninja-build.com"
+      - "C:/Users/henri/AppData/Roaming/npm/ninja-build.exe"
+      - "C:/Users/henri/AppData/Roaming/npm/ninja-build"
+      - "C:/Users/henri/AppData/Roaming/npm/ninja.com"
+      - "C:/Users/henri/AppData/Roaming/npm/ninja.exe"
+      - "C:/Users/henri/AppData/Roaming/npm/ninja"
+      - "C:/Users/henri/AppData/Roaming/npm/samu.com"
+      - "C:/Users/henri/AppData/Roaming/npm/samu.exe"
+      - "C:/Users/henri/AppData/Roaming/npm/samu"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/ninja-build"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/ninja.com"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/ninja.exe"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/ninja"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/samu.com"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/samu.exe"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/samu"
+      - "C:/Users/henri/.dotnet/tools/ninja-build.com"
+      - "C:/Users/henri/.dotnet/tools/ninja-build.exe"
+      - "C:/Users/henri/.dotnet/tools/ninja-build"
+      - "C:/Users/henri/.dotnet/tools/ninja.com"
+      - "C:/Users/henri/.dotnet/tools/ninja.exe"
+      - "C:/Users/henri/.dotnet/tools/ninja"
+      - "C:/Users/henri/.dotnet/tools/samu.com"
+      - "C:/Users/henri/.dotnet/tools/samu.exe"
+      - "C:/Users/henri/.dotnet/tools/samu"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/ninja-build"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/ninja.com"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/ninja"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/samu.com"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/samu.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/samu"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/ninja-build.com"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/ninja-build.exe"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/ninja-build"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/ninja.com"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/ninja.exe"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/ninja"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/samu.com"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/samu.exe"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/samu"
+      - "C:/Users/henri/go/bin/ninja-build.com"
+      - "C:/Users/henri/go/bin/ninja-build.exe"
+      - "C:/Users/henri/go/bin/ninja-build"
+      - "C:/Users/henri/go/bin/ninja.com"
+      - "C:/Users/henri/go/bin/ninja.exe"
+      - "C:/Users/henri/go/bin/ninja"
+      - "C:/Users/henri/go/bin/samu.com"
+      - "C:/Users/henri/go/bin/samu.exe"
+      - "C:/Users/henri/go/bin/samu"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/ninja-build"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/ninja.com"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/ninja.exe"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/ninja"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/samu.com"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/samu.exe"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/samu"
+      - "C:/Program Files (x86)/Nmap/ninja-build.com"
+      - "C:/Program Files (x86)/Nmap/ninja-build.exe"
+      - "C:/Program Files (x86)/Nmap/ninja-build"
+      - "C:/Program Files (x86)/Nmap/ninja.com"
+      - "C:/Program Files (x86)/Nmap/ninja.exe"
+      - "C:/Program Files (x86)/Nmap/ninja"
+      - "C:/Program Files (x86)/Nmap/samu.com"
+      - "C:/Program Files (x86)/Nmap/samu.exe"
+      - "C:/Program Files (x86)/Nmap/samu"
+      - "C:/Users/henri/AppData/Local/Python/bin/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Python/bin/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Python/bin/ninja-build"
+      - "C:/Users/henri/AppData/Local/Python/bin/ninja.com"
+      - "C:/Users/henri/AppData/Local/Python/bin/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Python/bin/ninja"
+      - "C:/Users/henri/AppData/Local/Python/bin/samu.com"
+      - "C:/Users/henri/AppData/Local/Python/bin/samu.exe"
+      - "C:/Users/henri/AppData/Local/Python/bin/samu"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/ninja-build.com"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/ninja-build.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/ninja-build"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/ninja.com"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/ninja.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/ninja"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/samu.com"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/samu.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/samu"
+      - "C:/msys64/ucrt64/bin/ninja-build.com"
+      - "C:/msys64/ucrt64/bin/ninja-build.exe"
+      - "C:/msys64/ucrt64/bin/ninja-build"
+      - "C:/msys64/ucrt64/bin/ninja.com"
+    found: "C:/msys64/ucrt64/bin/ninja.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -95,6 +389,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -161,6 +456,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -539,6 +835,27 @@ events:
       - "C:/Program Files/GitHub CLI/dpclang++.com"
       - "C:/Program Files/GitHub CLI/dpclang++.exe"
       - "C:/Program Files/GitHub CLI/dpclang++"
+      - "C:/Program Files/VSCodium/bin/c++.com"
+      - "C:/Program Files/VSCodium/bin/c++.exe"
+      - "C:/Program Files/VSCodium/bin/c++"
+      - "C:/Program Files/VSCodium/bin/g++.com"
+      - "C:/Program Files/VSCodium/bin/g++.exe"
+      - "C:/Program Files/VSCodium/bin/g++"
+      - "C:/Program Files/VSCodium/bin/cl.com"
+      - "C:/Program Files/VSCodium/bin/cl.exe"
+      - "C:/Program Files/VSCodium/bin/cl"
+      - "C:/Program Files/VSCodium/bin/bcc.com"
+      - "C:/Program Files/VSCodium/bin/bcc.exe"
+      - "C:/Program Files/VSCodium/bin/bcc"
+      - "C:/Program Files/VSCodium/bin/icx.com"
+      - "C:/Program Files/VSCodium/bin/icx.exe"
+      - "C:/Program Files/VSCodium/bin/icx"
+      - "C:/Program Files/VSCodium/bin/clang++.com"
+      - "C:/Program Files/VSCodium/bin/clang++.exe"
+      - "C:/Program Files/VSCodium/bin/clang++"
+      - "C:/Program Files/VSCodium/bin/dpclang++.com"
+      - "C:/Program Files/VSCodium/bin/dpclang++.exe"
+      - "C:/Program Files/VSCodium/bin/dpclang++"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/c++.com"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/c++.exe"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/c++"
@@ -857,8 +1174,6 @@ events:
       - "C:/msys64/ucrt64/bin/c++.com"
     found: "C:/msys64/ucrt64/bin/c++.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -877,6 +1192,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -926,8 +1242,6 @@ events:
       - "C:/msys64/ucrt64/share/cmake/Modules/"
     found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -946,6 +1260,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -989,7 +1304,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
       
       The CXX compiler identification is GNU, found in:
-        C:/Users/henri/Documentos/Orbit/build/CMakeFiles/4.5.2/CompilerIdCXX/a.exe
+        C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/4.5.2/CompilerIdCXX/a.exe
       
   -
     kind: "find-v1"
@@ -1029,6 +1344,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1052,8 +1368,6 @@ events:
       - "C:/msys64/ucrt64/bin/ar.com"
     found: "C:/msys64/ucrt64/bin/ar.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1072,6 +1386,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1133,6 +1448,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1156,8 +1472,6 @@ events:
       - "C:/msys64/ucrt64/bin/ranlib.com"
     found: "C:/msys64/ucrt64/bin/ranlib.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1176,6 +1490,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1237,6 +1552,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1260,8 +1576,6 @@ events:
       - "C:/msys64/ucrt64/bin/strip.com"
     found: "C:/msys64/ucrt64/bin/strip.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1280,6 +1594,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1341,6 +1656,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1364,8 +1680,6 @@ events:
       - "C:/msys64/ucrt64/bin/ld.com"
     found: "C:/msys64/ucrt64/bin/ld.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1384,6 +1698,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1445,6 +1760,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1468,8 +1784,6 @@ events:
       - "C:/msys64/ucrt64/bin/nm.com"
     found: "C:/msys64/ucrt64/bin/nm.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1488,6 +1802,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1549,6 +1864,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1572,8 +1888,6 @@ events:
       - "C:/msys64/ucrt64/bin/objdump.com"
     found: "C:/msys64/ucrt64/bin/objdump.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1592,6 +1906,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1653,6 +1968,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1676,8 +1992,6 @@ events:
       - "C:/msys64/ucrt64/bin/objcopy.com"
     found: "C:/msys64/ucrt64/bin/objcopy.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1696,6 +2010,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1757,6 +2072,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1780,8 +2096,6 @@ events:
       - "C:/msys64/ucrt64/bin/readelf.com"
     found: "C:/msys64/ucrt64/bin/readelf.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1800,6 +2114,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1861,6 +2176,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1884,8 +2200,6 @@ events:
       - "C:/msys64/ucrt64/bin/dlltool.com"
     found: "C:/msys64/ucrt64/bin/dlltool.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -1904,6 +2218,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -1965,6 +2280,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -1988,8 +2304,6 @@ events:
       - "C:/msys64/ucrt64/bin/addr2line.com"
     found: "C:/msys64/ucrt64/bin/addr2line.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -2008,6 +2322,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -2069,6 +2384,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -2143,6 +2459,9 @@ events:
       - "C:/Program Files/GitHub CLI/tapi.com"
       - "C:/Program Files/GitHub CLI/tapi.exe"
       - "C:/Program Files/GitHub CLI/tapi"
+      - "C:/Program Files/VSCodium/bin/tapi.com"
+      - "C:/Program Files/VSCodium/bin/tapi.exe"
+      - "C:/Program Files/VSCodium/bin/tapi"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/tapi.com"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/tapi.exe"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/tapi"
@@ -2202,8 +2521,6 @@ events:
       - "C:/Users/henri/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
     found: false
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -2222,6 +2539,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -2286,6 +2604,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -2318,8 +2637,6 @@ events:
       - "C:/msys64/ucrt64/bin/gcc-ar.com"
     found: "C:/msys64/ucrt64/bin/gcc-ar.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -2338,6 +2655,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -2402,6 +2720,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -2434,8 +2753,6 @@ events:
       - "C:/msys64/ucrt64/bin/gcc-ranlib.com"
     found: "C:/msys64/ucrt64/bin/gcc-ranlib.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -2454,6 +2771,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -2500,9 +2818,6 @@ events:
       - "windres"
       - "windres"
     candidate_directories:
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/msys64/ucrt64/sbin/"
-      - "C:/msys64/ucrt64/"
       - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/"
       - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
@@ -2520,6 +2835,7 @@ events:
       - "C:/Program Files/Go/bin/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files/VSCodium/bin/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python310/"
       - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/"
@@ -2546,15 +2862,115 @@ events:
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/ucrt64/sbin/"
+      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/ORBIT/bin/"
       - "C:/Program Files (x86)/ORBIT/sbin/"
       - "C:/Program Files (x86)/ORBIT/"
     searched_directories:
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/windres.com"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/windres.exe"
+      - "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/windres"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/windres.com"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/windres.exe"
+      - "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/windres"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/windres.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/windres.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/windres"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/windres.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/windres.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/windres"
+      - "C:/Windows/System32/windres.com"
+      - "C:/Windows/System32/windres.exe"
+      - "C:/Windows/System32/windres"
+      - "C:/Windows/windres.com"
+      - "C:/Windows/windres.exe"
+      - "C:/Windows/windres"
+      - "C:/Windows/System32/wbem/windres.com"
+      - "C:/Windows/System32/wbem/windres.exe"
+      - "C:/Windows/System32/wbem/windres"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres"
+      - "C:/Windows/System32/OpenSSH/windres.com"
+      - "C:/Windows/System32/OpenSSH/windres.exe"
+      - "C:/Windows/System32/OpenSSH/windres"
+      - "C:/Program Files/dotnet/windres.com"
+      - "C:/Program Files/dotnet/windres.exe"
+      - "C:/Program Files/dotnet/windres"
+      - "C:/Program Files/nodejs/windres.com"
+      - "C:/Program Files/nodejs/windres.exe"
+      - "C:/Program Files/nodejs/windres"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/windres.com"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/windres.exe"
+      - "C:/ProgramData/UNIVALI/Portugol Studio/windres"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/windres.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/windres.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/windres"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/windres.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/windres.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/windres"
+      - "C:/Program Files/Go/bin/windres.com"
+      - "C:/Program Files/Go/bin/windres.exe"
+      - "C:/Program Files/Go/bin/windres"
+      - "C:/Program Files/Git/cmd/windres.com"
+      - "C:/Program Files/Git/cmd/windres.exe"
+      - "C:/Program Files/Git/cmd/windres"
+      - "C:/Program Files/GitHub CLI/windres.com"
+      - "C:/Program Files/GitHub CLI/windres.exe"
+      - "C:/Program Files/GitHub CLI/windres"
+      - "C:/Program Files/VSCodium/bin/windres.com"
+      - "C:/Program Files/VSCodium/bin/windres.exe"
+      - "C:/Program Files/VSCodium/bin/windres"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/windres.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/windres.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/windres"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/windres.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/windres.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python310/windres"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/windres.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/windres.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/Scripts/windres"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/windres.com"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/windres.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Python/Python314/windres"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/windres.com"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/windres.exe"
+      - "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/windres"
+      - "C:/Users/henri/AppData/Roaming/npm/windres.com"
+      - "C:/Users/henri/AppData/Roaming/npm/windres.exe"
+      - "C:/Users/henri/AppData/Roaming/npm/windres"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/windres.com"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/windres.exe"
+      - "C:/Users/henri/AppData/Local/GitHubDesktop/bin/windres"
+      - "C:/Users/henri/.dotnet/tools/windres.com"
+      - "C:/Users/henri/.dotnet/tools/windres.exe"
+      - "C:/Users/henri/.dotnet/tools/windres"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/windres.com"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/windres.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/bin/windres"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/windres.com"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/windres.exe"
+      - "C:/Program Files/lua-5.5.0_Win64_bin/windres"
+      - "C:/Users/henri/go/bin/windres.com"
+      - "C:/Users/henri/go/bin/windres.exe"
+      - "C:/Users/henri/go/bin/windres"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/windres.com"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/windres.exe"
+      - "C:/Users/henri/AppData/Local/PowerToys/DSCModules/windres"
+      - "C:/Program Files (x86)/Nmap/windres.com"
+      - "C:/Program Files (x86)/Nmap/windres.exe"
+      - "C:/Program Files (x86)/Nmap/windres"
+      - "C:/Users/henri/AppData/Local/Python/bin/windres.com"
+      - "C:/Users/henri/AppData/Local/Python/bin/windres.exe"
+      - "C:/Users/henri/AppData/Local/Python/bin/windres"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/windres.com"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/windres.exe"
+      - "C:/Users/henri/AppData/Local/Programs/Ollama/windres"
       - "C:/msys64/ucrt64/bin/windres.com"
     found: "C:/msys64/ucrt64/bin/windres.exe"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -2573,6 +2989,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
@@ -2611,8 +3028,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc"
-      binary: "C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc"
+      source: "C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/CMakeScratch/TryCompile-6d85my"
+      binary: "C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/CMakeScratch/TryCompile-6d85my"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2623,13 +3040,10 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc'
+        Change Dir: 'C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/CMakeScratch/TryCompile-6d85my'
         
-        Run Build Command(s): C:/msys64/ucrt64/bin/cmake.exe -E env VERBOSE=1 C:/msys64/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_c6334/fast
-        C:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_c6334.dir\\build.make CMakeFiles/cmTC_c6334.dir/build
-        mingw32-make[1]: Entering directory 'C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc'
-        Building CXX object CMakeFiles/cmTC_c6334.dir/CMakeCXXCompilerABI.cpp.obj
-        C:\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\msys64\\ucrt64\\share\\cmake\\Modules\\CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_b0d7d
+        [1/2] C:\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj -c C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe
         Target: x86_64-w64-mingw32
@@ -2637,8 +3051,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.0 (Rev9, Built by MSYS2 project) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_c6334.dir\\'
-         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:\\msys64\\ucrt64\\share\\cmake\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_c6334.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\henri\\AppData\\Local\\Temp\\ccFhaOJf.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_b0d7d.dir/'
+         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_b0d7d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\henri\\AppData\\Local\\Temp\\ccZeRvlb.s
         GNU C++20 (Rev9, Built by MSYS2 project) version 16.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
@@ -2661,14 +3075,13 @@ events:
          C:/msys64/ucrt64/bin/../../ucrt64/include
         End of search list.
         Compiler executable checksum: 612eb5f278de754ec5a2fb61892f410d
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_c6334.dir\\'
-         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\henri\\AppData\\Local\\Temp\\ccFhaOJf.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_b0d7d.dir/'
+         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\henri\\AppData\\Local\\Temp\\ccZeRvlb.s
         GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
         COMPILER_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/msys64/ucrt64/bin/../../ucrt64/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_c6334.exe
-        C:\\msys64\\ucrt64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_c6334.dir\\link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\windows\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_b0d7d.exe -Wl,--out-implib,libcmTC_b0d7d.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
         COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe
         COLLECT_LTO_WRAPPER=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
@@ -2679,16 +3092,12 @@ events:
         gcc version 16.2.0 (Rev9, Built by MSYS2 project) 
         COMPILER_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/msys64/ucrt64/bin/../../ucrt64/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c6334.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_c6334.'
-         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_c6334.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v --whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a --no-whole-archive --out-implib libcmTC_c6334.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b0d7d.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_b0d7d.'
+         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_b0d7d.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_b0d7d.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
         collect2 version 16.2.0
-        C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_c6334.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v --whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a --no-whole-archive --out-implib libcmTC_c6334.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_b0d7d.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_b0d7d.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
         GNU ld (GNU Binutils) 2.47.20260726
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c6334.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_c6334.'
-        C:\\msys64\\ucrt64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_c6334.dir/objects.a
-        C:\\msys64\\ucrt64\\bin\\ar.exe qc CMakeFiles\\cmTC_c6334.dir/objects.a @CMakeFiles\\cmTC_c6334.dir\\objects1.rsp
-        C:\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a -Wl,--no-whole-archive -o cmTC_c6334.exe -Wl,--out-implib,libcmTC_c6334.dll.a -Wl,--major-image-version,0,--minor-image-version,0
-        mingw32-make[1]: Leaving directory 'C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b0d7d.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_b0d7d.'
         
       exitCode: 0
   -
@@ -2727,13 +3136,10 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc']
+        ignore line: [Change Dir: 'C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/CMakeScratch/TryCompile-6d85my']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/msys64/ucrt64/bin/cmake.exe -E env VERBOSE=1 C:/msys64/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_c6334/fast]
-        ignore line: [C:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_c6334.dir\\build.make CMakeFiles/cmTC_c6334.dir/build]
-        ignore line: [mingw32-make[1]: Entering directory 'C:/Users/henri/Documentos/Orbit/build/CMakeFiles/CMakeScratch/TryCompile-i7o3hc']
-        ignore line: [Building CXX object CMakeFiles/cmTC_c6334.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [C:\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\msys64\\ucrt64\\share\\cmake\\Modules\\CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_b0d7d]
+        ignore line: [[1/2] C:\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj -c C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe]
         ignore line: [Target: x86_64-w64-mingw32]
@@ -2741,8 +3147,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.0 (Rev9  Built by MSYS2 project) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_c6334.dir\\']
-        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:\\msys64\\ucrt64\\share\\cmake\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_c6334.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\henri\\AppData\\Local\\Temp\\ccFhaOJf.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_b0d7d.dir/']
+        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_b0d7d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\henri\\AppData\\Local\\Temp\\ccZeRvlb.s]
         ignore line: [GNU C++20 (Rev9  Built by MSYS2 project) version 16.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
@@ -2765,8 +3171,8 @@ events:
         ignore line: [ C:/msys64/ucrt64/bin/../../ucrt64/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 612eb5f278de754ec5a2fb61892f410d]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_c6334.dir\\']
-        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\henri\\AppData\\Local\\Temp\\ccFhaOJf.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_b0d7d.dir/']
+        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\henri\\AppData\\Local\\Temp\\ccZeRvlb.s]
         ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
         ignore line: [COMPILER_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/]
@@ -2779,9 +3185,8 @@ events:
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
         ignore line: [C:/msys64/ucrt64/bin/../../ucrt64/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_c6334.dir\\CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_c6334.exe]
-        ignore line: [C:\\msys64\\ucrt64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_c6334.dir\\link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\windows\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_b0d7d.exe -Wl --out-implib libcmTC_b0d7d.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
@@ -2801,13 +3206,13 @@ events:
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
         ignore line: [C:/msys64/ucrt64/bin/../../ucrt64/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c6334.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_c6334.']
-        link line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_c6334.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v --whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a --no-whole-archive --out-implib libcmTC_c6334.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b0d7d.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_b0d7d.']
+        link line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_b0d7d.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_b0d7d.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore, skip following value
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll] ==> skip value of -plugin
           arg [-plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
@@ -2830,7 +3235,7 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_c6334.exe] ==> skip value of -o
+          arg [cmTC_b0d7d.exe] ==> skip value of -o
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o]
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
           arg [-LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
@@ -2842,11 +3247,9 @@ events:
           arg [-LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
           arg [-LC:/msys64/ucrt64/bin/../../ucrt64/lib] ==> dir [C:/msys64/ucrt64/bin/../../ucrt64/lib]
           arg [-v] ==> ignore
-          arg [--whole-archive] ==> ignore
-          arg [CMakeFiles\\cmTC_c6334.dir/objects.a] ==> ignore
-          arg [--no-whole-archive] ==> ignore
+          arg [CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_c6334.dll.a] ==> ignore
+          arg [libcmTC_b0d7d.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -2872,9 +3275,9 @@ events:
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o]
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
         ignore line: [collect2 version 16.2.0]
-        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_c6334.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v --whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a --no-whole-archive --out-implib libcmTC_c6334.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
-        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_c6334.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v --whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a --no-whole-archive --out-implib libcmTC_c6334.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
-        ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\cckcfBeV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_c6334.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v --whole-archive CMakeFiles\\cmTC_c6334.dir/objects.a --no-whole-archive --out-implib libcmTC_c6334.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_b0d7d.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_b0d7d.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
+        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_b0d7d.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_b0d7d.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\henri\\AppData\\Local\\Temp\\ccuSWNYk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_b0d7d.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_b0d7d.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_b0d7d.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
         linker tool for 'CXX': C:/msys64/ucrt64/x86_64-w64-mingw32/bin/ld.exe -m;i386pep
         remove lib [msvcrt]
         remove lib [msvcrt]
@@ -2945,19 +3348,419 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "C:/Users/henri/Documentos/Orbit/build/CMakeFiles/pkgRedirects/raylibConfig.cmake"
+        path: "C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/pkgRedirects/raylibConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "C:/Users/henri/Documentos/Orbit/build/CMakeFiles/pkgRedirects/raylib-config.cmake"
+        path: "C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/pkgRedirects/raylib-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "C:/Users/henri/Documentos/Orbit/build/CMakeFiles/pkgRedirects/lib/cps/raylib.cps"
+        path: "C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/pkgRedirects/lib/cps/raylib.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "C:/Users/henri/Documentos/Orbit/build/CMakeFiles/pkgRedirects/share/cps/raylib.cps"
+        path: "C:/Users/henri/Documentos/ORBIT-2D/build/CMakeFiles/pkgRedirects/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/.vscode/extensions/ms-dotnettools.csdevkit-11.12.10-win32-x64/out/dotnetup/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Common Files/Oracle/Java/javapath/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Common Files/Oracle/Java/javapath/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Common Files/Oracle/Java/javapath/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Common Files/Oracle/Java/javapath/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/nodejs/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/nodejs/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/nodejs/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/nodejs/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Go/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Go/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Go/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Go/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/GitHub CLI/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/GitHub CLI/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/GitHub CLI/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/GitHub CLI/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/VSCodium/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/VSCodium/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/VSCodium/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/VSCodium/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/Scripts/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Python/Python310/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Microsoft/WindowsApps/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Roaming/npm/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Roaming/npm/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Roaming/npm/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Roaming/npm/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/AppData/Local/Programs/Microsoft VS Code/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/lua-5.5.0_Win64_bin/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/lua-5.5.0_Win64_bin/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/lua-5.5.0_Win64_bin/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/lua-5.5.0_Win64_bin/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/go/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/go/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/go/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/henri/go/share/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Nmap/raylibConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Nmap/raylib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Nmap/lib/cps/raylib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Nmap/share/cps/raylib.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2985,8 +3788,6 @@ events:
       mode: "config"
       version: "6.2.0"
     search_context:
-      CMAKE_PREFIX_PATH:
-        - "C:/msys64/ucrt64"
       ENV{PATH}:
         - "C:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler"
@@ -3005,6 +3806,7 @@ events:
         - "C:\\Program Files\\Go\\bin"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\VSCodium\\bin"
         - "c:\\Users\\henri\\.vscode\\extensions\\ms-dotnettools.csdevkit-11.12.10-win32-x64\\out\\dotnetup"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
         - "C:\\Users\\henri\\AppData\\Local\\Programs\\Python\\Python310\\"
