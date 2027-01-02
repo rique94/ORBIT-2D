@@ -1,7 +1,5 @@
 #pragma once
 
-#include <string>
-
 #include "raylib.h"
 
 class CelestialBodies
@@ -22,6 +20,7 @@ public:
         mass = massa;
         color = cor;
     }
+    inline CelestialBodies() {}
 
     //geters
     float getRadius()
@@ -43,6 +42,14 @@ public:
     const char* getName()
     {
         return name;
+    }
+    Vector2 getPosition()
+    {
+        return position;
+    }
+    float getMass()
+    {
+        return mass;
     }
 
     // métodos para desenhar mais facil
