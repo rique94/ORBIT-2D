@@ -5,7 +5,10 @@
 #include "../../headers/colors/colors.h"
 #include "../../headers/window/window.h"
 #include "../../headers/objects/celestialObjects.h"
+#include "../../headers/machine/machine.h"
 
+//botão de iniciar
+Rectangle buttonInit = {(float)330, (float)30, 270, 50};
 // função de simular
 int simulation()
 {
@@ -15,13 +18,17 @@ int simulation()
     Vector2 mousePosition;
     CelestialBodies *element = nullptr;
 
+    bool isSimulatig = false;
+
+    Color colorButton = BLACK;
+
     while (true)
     {
         // verificações antes de desenhar tudo
         if (IsKeyPressed(KEY_ESCAPE))
         {
-            //deleteando e liberando a memória:
-            for (CelestialBodies* body : elements)
+            // deleteando e liberando a memória:
+            for (CelestialBodies *body : elements)
             {
                 delete body;
             }
@@ -30,8 +37,8 @@ int simulation()
         }
         if (WindowShouldClose())
         {
-            //deleteando e liberando a memória:
-            for (CelestialBodies* body : elements)
+            // deleteando e liberando a memória:
+            for (CelestialBodies *body : elements)
             {
                 delete body;
             }
@@ -44,7 +51,7 @@ int simulation()
         mousePosition = GetMousePosition();
 
         // verificando se soltou o mouse
-        
+
         // Verificiando se o mouse está em algum elemento do painel
         for (int i = 0; i < celestialBodies.size(); i++)
         {
@@ -61,23 +68,43 @@ int simulation()
                 }
             }
         }
-        //verificando se está com algum planeta e se está no "espaço"
-        if (IsMouseButtonReleased(MOUSE_BUTTON_LEFT) &&  mousePosition.x > 280 && isMouseDown && element)
+        // verificando se está com algum planeta e se está no "espaço"
+        if (IsMouseButtonReleased(MOUSE_BUTTON_LEFT) && mousePosition.x > 280 && isMouseDown && element)
         {
-            //criando um novo corpo celeste para representar no "espaço"
+            // criando um novo corpo celeste para representar no "espaço"
             CelestialBodies *body = new CelestialBodies(element->getName(), {mousePosition.x, mousePosition.y}, element->getRadius(), element->getMass(), element->getColor());
 
-            //adicionando no array de objetos estáticos não interagidos
+            // adicionando no array de objetos estáticos não interagidos
             elements.push_back(body);
-            //colocando pra false
+            // colocando pra false
             isMouseDown = false;
         }
-        //fazendo verificação final pro mouse
+        //verificando se o mouse clicou no botão de inciar
+        if (CheckCollisionPointRec(mousePosition, buttonInit))
+        {
+            colorButton = darkGray;
+            if(IsMouseButtonPressed(MOUSE_BUTTON_LEFT))
+            {
+                //atualizando o fiotão pra chamar a fiota da machine
+                isSimulatig = true;
+            }
+        }
+        else
+        {
+            colorButton = BLACK;
+        }
+        // fazendo verificação final pro mouse
         if (IsMouseButtonReleased(MOUSE_BUTTON_LEFT))
         {
             isMouseDown = false;
         }
+        if(isSimulatig)
+        {
+            machine(elements);
+        }
 
+
+        //desenhando tudo
         BeginDrawing();
 
         ClearBackground(BLACK);
@@ -105,14 +132,19 @@ int simulation()
         // Netuno
         NeptunePanel.DrawCelestialObjectPanel();
 
+        // desenhando o botão de simular
 
-        //desenhando objetos estáticos já interagidos antes
+        DrawRectangle(330, 30, 270, 50, colorButton);
+        DrawRectangleLines(330, 30, 270, 50, WHITE);
+        DrawText("Iniciar simulação", 340, 40, 30, WHITE);
+
+        // desenhando objetos estáticos já interagidos antes
         for (int i = 0; i < elements.size(); i++)
         {
             DrawCircle(elements[i]->getX(), elements[i]->getY(), elements[i]->getRadius(), elements[i]->getColor());
         }
 
-        //desenhando interação
+        // desenhando interação
         if (isMouseDown)
         {
             DrawCircle(mousePosition.x, mousePosition.y, element->getRadius(), element->getColor());

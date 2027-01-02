@@ -241,7 +241,7 @@ ORBIT_BINARY_DIR:STATIC=C:/Users/henri/Documentos/ORBIT-2D/build
 ORBIT_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-ORBIT_SOURCE_DIR:STATIC=C:/users/henri/Documentos/ORBIT-2D
+ORBIT_SOURCE_DIR:STATIC=C:/Users/henri/Documentos/ORBIT-2D
 
 //The directory containing a CMake configuration file for raylib.
 raylib_DIR:PATH=C:/msys64/ucrt64/lib/cmake/raylib

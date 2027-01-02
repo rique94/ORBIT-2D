@@ -10,6 +10,7 @@ private:
     float mass;
     Color color;
     const char* name;
+    Vector2 velocity;
 
 public:
     inline CelestialBodies(const char* nome, Vector2 posi, float raio, float massa, Color cor)
@@ -47,9 +48,21 @@ public:
     {
         return position;
     }
+    void setPosition(Vector2 Position)
+    {
+        position = Position;
+    }
     float getMass()
     {
         return mass;
+    }
+    Vector2 getVelocity()
+    {
+        return velocity;
+    }
+    void setVelocity(Vector2 newVelocity)
+    {
+        velocity = newVelocity;
     }
 
     // métodos para desenhar mais facil

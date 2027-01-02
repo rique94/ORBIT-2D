@@ -1,4 +1,4 @@
-# Install script for directory: C:/users/henri/Documentos/ORBIT-2D
+# Install script for directory: C:/Users/henri/Documentos/ORBIT-2D
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
